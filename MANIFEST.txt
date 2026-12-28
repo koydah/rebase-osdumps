@@ -1,0 +1,22 @@
+=== SMART DUMPER v5.0 MANIFEST ===
+RunDir: Smart_Dumps/osdump_20261229_042157
+Trigger: auto-settle
+Hooks: loadstring, request, http_request, http.request, game.HttpGet, RemoteEvent.FireServer, UnreliableRemoteEvent.FireServer, RemoteFunction.InvokeServer, __namecall
+Captured: Stages=5 HTTP=8 UINodes=0 RawGUIs=29 Remotes=0 VMPools=39
+
+--- Written Files (12) ---
+raw_artifacts/http/http_001.lua (105B)
+raw_artifacts/http/http_002.lua (3170798B)
+raw_artifacts/http/http_003.lua (16621B)
+raw_artifacts/stages/stage_004.lua (1037769B)
+raw_artifacts/http/http_004.lua (27433B)
+raw_artifacts/http/http_005.lua (12B)
+raw_artifacts/http/http_006.lua (18187B)
+raw_artifacts/http/http_007.lua (535654B)
+raw_artifacts/http/http_008.lua (2B)
+reconstructed_open_source.lua (7267854B)
+raw_artifacts/full_raw_gui.lua (7267546B)
+raw_artifacts/vm_constant_pools.lua (19935B)
+
+--- Disk Write Errors (0) ---
+(none)

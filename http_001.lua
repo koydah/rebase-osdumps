@@ -1,0 +1,2 @@
+
+loadstring(game:HttpGet("https://gitlab.com/PrismSoftworks/novoline/-/raw/main/public/novoline.lua"))()
